@@ -1,6 +1,6 @@
 cask "bloodlight" do
-  version "0.1.0"
-  sha256 "e7ecd9c81ae6a8bdf7c1a6b89781cf99fbe03bbef2cd117b303fb7ca2aab4840"
+  version "0.2.0"
+  sha256 "f277f5e614fd0eb6590b8c9528817a8920ab4d461876bd4751ae88ff9b7b1801"
 
   url "https://github.com/sutekimeppou/bloodlight/releases/download/v#{version}/Bloodlight-#{version}-arm64.zip"
   name "Bloodlight"
@@ -13,7 +13,7 @@ cask "bloodlight" do
   app "Bloodlight.app"
 
   caveats <<~EOS
-    Bloodlight isn't notarized by Apple. If macOS blocks it, open it once, then
-    choose System Settings > Privacy & Security > Open Anyway.
+    Bloodlight is ad-hoc signed but not notarized by Apple, so Gatekeeper blocks
+    the first launch. Approve it in System Settings > Privacy & Security > Open Anyway.
   EOS
 end
